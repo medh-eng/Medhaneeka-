@@ -12,3 +12,7 @@ In WordPress, go to **Appearance → Themes → Add New → Upload Theme**, choo
 The homepage is provided by `front-page.php` and does not require a page builder. See the theme's `README.txt` for additional notes. The editable source and ZIP are the same version; when changing source, rebuild the ZIP before uploading the revised theme.
 
 Company: Medhaneeka Healthcare Private Limited · https://medhaneekahealthcare.in
+
+## Games website
+
+`games-site/` builds https://games.medhaneekahealthcare.in (game list, privacy policy per game, support, terms, data deletion). See [games-site/README.md](games-site/README.md). Support email: support@medhaneekahealthcare.in

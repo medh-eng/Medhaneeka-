@@ -1,0 +1,25 @@
+{
+  "company": "Medhaneeka Healthcare Private Limited",
+  "brand": "Medhaneeka Games",
+  "city": "Nagpur, Maharashtra, India",
+  "email": "support@medhaneekahealthcare.in",
+  "site": "https://games.medhaneekahealthcare.in",
+  "company_site": "https://medhaneekahealthcare.in",
+  "admob_publisher_id": "",
+  "_help": "Each game: audience = children | general | adults. ads / purchases / online = what the RELEASED game does today. Turn a flag on, rebuild and upload BEFORE the game version with that feature goes out. play_id = Android package name. released = true shows the Google Play link (only once it is live).",
+  "games": [
+    {"slug": "bella", "name": "Bella the Cute Puppy", "logo": "logo_bella.jpg", "plate": "#7ed6c4", "round": true, "audience": "children", "ads": false, "purchases": false, "online": false, "play_id": "com.medhaneeka.bella", "released": false, "repo": "Bella-cute-puppy"},
+    {"slug": "vyuha", "name": "Vyuha", "logo": "logo_vyuha.jpg", "plate": "#fefefe", "audience": "general", "ads": false, "purchases": false, "online": false, "play_id": "", "released": false, "repo": "vyuha"},
+    {"slug": "black-swan", "name": "Black Swan 2049", "logo": "logo_blackswan.jpg", "plate": "#050612", "audience": "general", "ads": false, "purchases": false, "online": false, "play_id": "", "released": false, "repo": "blackswan"},
+    {"slug": "corebound", "name": "Corebound", "logo": "logo_corebound.jpg", "plate": "#060807", "audience": "general", "ads": false, "purchases": false, "online": false, "play_id": "", "released": false, "repo": "Corebound"},
+    {"slug": "indistock", "name": "Indistock", "logo": "logo_indistock.jpg", "plate": "#ffffff", "audience": "general", "ads": false, "purchases": false, "online": false, "play_id": "com.medheng.indistock", "released": false, "repo": "Indistock"},
+    {"slug": "yuddh", "name": "Yuddh: Rise of the Rajyas", "mark": "युद्ध", "plate": "#3a1410", "audience": "general", "ads": false, "purchases": false, "online": false, "play_id": "com.medheng.yuddh", "released": false, "repo": "Yuddh"},
+    {"slug": "swarajya", "name": "Yuddh: Swarajya", "mark": "स्वराज्य", "plate": "#5a2a08", "audience": "general", "ads": false, "purchases": false, "online": false, "play_id": "com.medheng.swarajya", "released": false, "repo": "Swarajya"},
+    {"slug": "battle-master", "name": "Battle Master: The Bell Marches", "mark": "BM", "plate": "#22303a", "audience": "general", "ads": false, "purchases": false, "online": false, "play_id": "", "released": false, "repo": "Battle-master"},
+    {"slug": "battle-master-2", "name": "Battle Master 2: The Fusion Forge", "mark": "BM II", "plate": "#3b2a16", "audience": "general", "ads": false, "purchases": false, "online": false, "play_id": "", "released": false, "repo": "battle-master-2"},
+    {"slug": "iron-doctrine", "name": "Iron Doctrine", "mark": "ID", "plate": "#2b2f33", "audience": "general", "ads": false, "purchases": false, "online": false, "play_id": "", "released": false, "repo": "iron-doctrine"},
+    {"slug": "red-signal", "name": "Red Signal: Find the One", "mark": "RS", "plate": "#4a0d12", "audience": "general", "ads": false, "purchases": false, "online": false, "play_id": "com.medhaneeka.harborwatch", "released": false, "repo": "rooftop-snipper"},
+    {"slug": "tile-rush", "name": "Tile Rush", "mark": "TR", "plate": "#14092e", "audience": "general", "ads": false, "purchases": false, "online": false, "play_id": "", "released": false, "repo": "Tile_Rush"},
+    {"slug": "moatwise", "name": "Moatwise", "kind": "App", "mark": "M", "plate": "#e9dccb", "markInk": "#3a2a1a", "audience": "adults", "ads": false, "purchases": true, "online": true, "own_policy": true, "play_id": "", "released": false, "repo": "mindset"}
+  ]
+}
